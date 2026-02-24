@@ -1,0 +1,44 @@
+KNN : k nearest neighbor  : supervised learning  ==> label 
+
+==> classification  : 
+
+==> 
+example 1: predicating movie generation  : 
+
+
+| IMDb Rating              | Duration | Genre  |
+| ------------------------ | -------- | ------ |
+| 8.0 (Mission Impossible) | 160      | Action | 46
+| 6.2 (Gadar 2)            | 170      | Action | 56
+| 7.2 (Rocky & Rani)       | 168      | Comedy | 54
+| 7.0 (OMG 2)              | 155      | Comedy | 41
+
+ now predict the genre of  "barbie" movie with IMDB_rating 7.4 and  duration 114 
+
+====> 
+
+Euclidean distance  formula  :  k=1   41  k=3  ==> 
+
+ d = sqrt((x1-x2)^2 + (y1 -y2)^2)
+
+	x1= 7.4 x2= 7.0   , y1 = 114 y2 = 155    (c,a,c)
+
+
+================
+
+example 2: 
+
+ex :2  try this   ===>  take  k=1
+
+Query → X = (Maths = 6, CS = 8)
+
+| Maths | CS | Result |
+| ----- | -- | ------ |
+| 4     | 3  | Fail   |
+| 6     | 7  | Pass   |
+| 7     | 8  | Pass   |
+| 5     | 5  | Fail   |
+| 8     | 8  | Pass   |
+
+
+
