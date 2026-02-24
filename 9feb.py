@@ -82,10 +82,25 @@ plt.show()
 
 # fontsize ,legend,grid: 
 
+"""
 days = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] 
 temperature = [36,37,37.9 ,40,41,42.8,43.5,44.2,44.9,45.6,46.3,47.6,48.2,48.9,49.5]
 
 plt.plot(days,temperature,color="g",marker="*",linestyle=":",linewidth=2,ms=10)
+plt.title("ahmedabad temperature",fontsize=15)
+plt.xlabel("days",fontsize=18)
+plt.ylabel("temperature",fontsize =18)
+plt.legend("temp_line",fontsize=15,loc=1)  # by default loc =0  means left side 
+plt.grid()
+plt.show()
+"""
+
+# short cut  of  : color , marker , linestyle : 
+
+days = [1,2,3,4,5,6,7,8,9,10,11,12,13,14,15] 
+temperature = [36,37,37.9 ,40,41,42.8,43.5,44.2,44.9,45.6,46.3,47.6,48.2,48.9,49.5]
+
+plt.plot(days,temperature,"rx:",linewidth=2,ms=10)   # g color  , marker : x linestyle : 
 plt.title("ahmedabad temperature",fontsize=15)
 plt.xlabel("days",fontsize=18)
 plt.ylabel("temperature",fontsize =18)
